@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 270" font-family="Georgia, serif">
+  <defs><marker id="o4" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#333"/></marker></defs>
+  <!-- replication Ornith-1.5-35B, raisonnement actif, T=0. Gauche : items exacts sur 20. Droite : sequence de six mots la plus repetee dans la reponse longue. -->
+  <g transform="translate(62,34)">
+    <line x1="0" y1="170" x2="0" y2="-8" stroke="#333" stroke-width="1.2" marker-end="url(#o4)"/>
+    <line x1="0" y1="170" x2="408" y2="170" stroke="#333" stroke-width="1.2" marker-end="url(#o4)"/>
+    <text x="-6" y="-16" font-size="11.5" font-style="italic" fill="#222">exact items / 20</text>
+    <g stroke="#ccc" stroke-width="0.6"><line x1="0" y1="30" x2="396" y2="30"/><line x1="0" y1="100" x2="396" y2="100"/></g>
+    <g font-size="9.5" fill="#444" text-anchor="end"><text x="-6" y="34">20</text><text x="-6" y="104">10</text></g>
+    <rect x="14" y="30" width="44" height="140" fill="#3d3d3d"/><g fill="#2a78d6"><rect x="80" y="30" width="44" height="140"/><rect x="146" y="30" width="44" height="140"/><rect x="212" y="30" width="44" height="140"/></g>
+    <rect x="278" y="93" width="44" height="77" fill="#8a8a8a"/><rect x="344" y="93" width="44" height="77" fill="#c4c4c4"/>
+    <g font-size="11" text-anchor="middle" fill="#111" font-weight="bold">
+      <text x="36" y="24">20</text><text x="102" y="24">20</text><text x="168" y="24">20</text><text x="234" y="24">20</text><text x="300" y="88">11</text><text x="366" y="88">11</text>
+    </g>
+    <g font-size="9.5" text-anchor="middle" fill="#333">
+      <text x="36" y="185">native</text><text x="36" y="197">k = 8</text>
+      <text x="102" y="185">law</text><text x="102" y="197">k = 64</text>
+      <text x="168" y="185">law</text><text x="168" y="197">k = 128</text>
+      <text x="234" y="185">law alone</text><text x="234" y="197">k = 128</text>
+      <text x="300" y="185">no</text><text x="300" y="197">correction</text><text x="300" y="209">k = 128</text>
+      <text x="366" y="185">attention</text><text x="366" y="197">setting only</text><text x="366" y="209">k = 128</text>
+    </g>
+  </g>
+  <g transform="translate(548,34)">
+    <line x1="0" y1="170" x2="0" y2="-8" stroke="#333" stroke-width="1.2" marker-end="url(#o4)"/>
+    <line x1="0" y1="170" x2="232" y2="170" stroke="#333" stroke-width="1.2" marker-end="url(#o4)"/>
+    <text x="-6" y="-16" font-size="11.5" font-style="italic" fill="#222">longest repetition in a long answer</text>
+    <g stroke="#ccc" stroke-width="0.6"><line x1="0" y1="30" x2="222" y2="30"/><line x1="0" y1="100" x2="222" y2="100"/></g>
+    <g font-size="9.5" fill="#444" text-anchor="end"><text x="-6" y="34">14 ×</text><text x="-6" y="104">7 ×</text></g>
+    <rect x="14" y="150" width="38" height="20" fill="#3d3d3d"/><g fill="#2a78d6"><rect x="68" y="150" width="38" height="20"/><rect x="122" y="150" width="38" height="20"/></g>
+    <rect x="176" y="30" width="38" height="140" fill="#8a8a8a"/>
+    <g font-size="11" text-anchor="middle" fill="#111" font-weight="bold">
+      <text x="33" y="144">2</text><text x="87" y="144">2</text><text x="141" y="144">2</text><text x="195" y="24">14</text>
+    </g>
+    <g font-size="9.5" text-anchor="middle" fill="#333">
+      <text x="33" y="185">native</text><text x="33" y="197">k = 8</text>
+      <text x="87" y="185">law</text><text x="87" y="197">k = 64</text>
+      <text x="141" y="185">law</text><text x="141" y="197">k = 128</text>
+      <text x="195" y="185">no</text><text x="195" y="197">correction</text><text x="195" y="209">k = 128</text>
+    </g>
+  </g>
+</svg>

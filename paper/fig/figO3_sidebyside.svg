@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 300" font-family="Georgia, serif">
+  <!-- meme modele, meme question, k = 128 : sans correction (gauche) et sous la loi (droite). Extraits reels. -->
+  <g transform="translate(14,10)">
+    <rect x="0" y="0" width="376" height="280" fill="#f3f3f3" stroke="#999" stroke-width="1"/>
+    <rect x="0" y="0" width="376" height="26" fill="#8a8a8a"/>
+    <text x="12" y="18" font-size="12.5" font-weight="bold" fill="#fff">k = 128, no correction</text>
+    <g font-family="Consolas, 'Courier New', monospace" font-size="9.6" fill="#222">
+      <text x="12" y="46" font-family="Georgia, serif" font-style="italic" font-size="10.5" fill="#555">"What caused the fall of the Western Roman Empire?"</text>
+      <text x="12" y="66">The causes of the fall of the Western Roman Empire are:</text>
+      <text x="12" y="79">1. Economic decline</text>
+      <text x="12" y="92">2. Political decline</text>
+      <text x="12" y="105">3. Military decline</text>
+      <text x="12" y="118">4. Social decline</text>
+      <text x="12" y="131">5. External factors</text>
+      <text x="12" y="148">Let me think about the causes more.</text>
+      <text x="12" y="165">The causes of the fall of the Western Roman Empire are:</text>
+      <text x="12" y="178">1. Economic decline</text>
+      <text x="12" y="191">2. Political decline</text>
+      <text x="12" y="204" fill="#777">[ ... the same block, fourteen times, up to the token limit ]</text>
+    </g>
+    <line x1="12" y1="220" x2="364" y2="220" stroke="#bbb" stroke-width="0.8"/>
+    <text x="12" y="238" font-style="italic" font-size="10.5" fill="#555">Short arithmetic items:</text>
+    <g font-family="Consolas, 'Courier New', monospace" font-size="10.5" fill="#222">
+      <text x="12" y="256">6 × 7 = 37        4 − 3 = 2        8 × 9 = 89</text>
+    </g>
+    <text x="364" y="272" font-size="11" font-weight="bold" text-anchor="end" fill="#333">11 / 20 exact</text>
+  </g>
+  <g transform="translate(410,10)">
+    <rect x="0" y="0" width="376" height="280" fill="#fff" stroke="#2a78d6" stroke-width="1.4"/>
+    <rect x="0" y="0" width="376" height="26" fill="#2a78d6"/>
+    <text x="12" y="18" font-size="12.5" font-weight="bold" fill="#fff">k = 128, logarithmic law (γ = 2.33)</text>
+    <g font-family="Consolas, 'Courier New', monospace" font-size="9.6" fill="#222">
+      <text x="12" y="46" font-family="Georgia, serif" font-style="italic" font-size="10.5" fill="#555">"What caused the fall of the Western Roman Empire?"</text>
+      <text x="12" y="66">The fall of the Western Roman Empire (traditionally dated</text>
+      <text x="12" y="79">to 476 CE, when the last emperor Romulus Augustulus was</text>
+      <text x="12" y="92">deposed by the Germanic chieftain Odoacer) was not caused</text>
+      <text x="12" y="105">by a single factor. [...] Here are the main causes:</text>
+      <text x="12" y="122" font-weight="bold">Military troubles</text>
+      <text x="12" y="135">The army struggled to recruit and maintain sufficient</text>
+      <text x="12" y="148">forces. Rome increasingly relied on hired mercenaries</text>
+      <text x="12" y="161">(foederati), who had little loyalty to Roman institutions.</text>
+      <text x="12" y="178" font-weight="bold">Economic difficulties</text>
+      <text x="12" y="191">Inflation, currency debasement, heavy taxation [...]</text>
+      <text x="12" y="204" fill="#777">[ ... four more causes, then a closing paragraph ]</text>
+    </g>
+    <line x1="12" y1="220" x2="364" y2="220" stroke="#bbb" stroke-width="0.8"/>
+    <text x="12" y="238" font-style="italic" font-size="10.5" fill="#555">Short arithmetic items:</text>
+    <g font-family="Consolas, 'Courier New', monospace" font-size="10.5" fill="#222">
+      <text x="12" y="256">6 × 7 = 42        4 − 3 = 1        8 × 9 = 72</text>
+    </g>
+    <text x="364" y="272" font-size="11" font-weight="bold" text-anchor="end" fill="#111">20 / 20 exact</text>
+  </g>
+</svg>
