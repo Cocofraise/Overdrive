@@ -5,7 +5,7 @@
 > **The code is coming.** For now this repository holds the paper, its figures and a plain-language explainer. The engine, a build of llama.cpp, will be added here. No weights: the method changes none.
 
 - **Author:** Vincent Mathieu Malet · ORCID [0009-0003-9945-7296](https://orcid.org/0009-0003-9945-7296) · independent researcher · cocofraise974@gmail.com
-- **Paper:** *Experts as Evidence: What Stabilising an Overloaded Mixture-of-Experts Reveals (Overdrive)*, v0, in [`paper/`](paper/) (English and French), DOI [10.5281/zenodo.24713478](https://doi.org/10.5281/zenodo.24713478)
+- **Paper:** *Experts as Evidence: What Stabilising an Overloaded Mixture-of-Experts Reveals (Overdrive)*, v0, in [`paper/`](paper/) (English and French), DOI [10.5281/zenodo.24713477](https://doi.org/10.5281/zenodo.24713477)
 - **Plain-language explainer:** [Forty maps, one treasure](vulgarisation/Forty-maps-one-treasure_EN.pdf) · [Quarante cartes, un trésor](vulgarisation/Quarante-cartes-un-tresor_FR.pdf)
 - **Licence:** CC BY-NC 4.0 for the paper, the figures and the explainer. Commercial use of the method's implementation requires a licence from the author (see [`LICENSE.md`](LICENSE.md)).
 
@@ -59,7 +59,7 @@ Their figures are given as obtained, on small samples. They are not claimed.
   author = {Malet, Vincent Mathieu},
   title  = {Experts as Evidence: What Stabilising an Overloaded Mixture-of-Experts Reveals (Overdrive)},
   year   = {2026},
-  doi    = {10.5281/zenodo.24713478},
+  doi    = {10.5281/zenodo.24713477},
   note   = {v0}
 }
 ```
