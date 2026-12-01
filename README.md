@@ -2,7 +2,7 @@
 
 **What stabilising an overloaded Mixture-of-Experts reveals.** A frozen MoE model is asked to use many more experts per token than it was trained with. One logarithmic law keeps it coherent. Measuring why it works shows that the native combination adds up vectors that compensate one another, and that each expert can instead be read as a piece of evidence.
 
-> **No code and no weights here.** This repository holds the paper, its figures and a plain-language explainer. The implementation lives in a research build of llama.cpp that has not been released.
+> **The code is coming.** For now this repository holds the paper, its figures and a plain-language explainer. The engine, a build of llama.cpp, will be added here. No weights: the method changes none.
 
 - **Author:** Vincent Mathieu Malet · ORCID [0009-0003-9945-7296](https://orcid.org/0009-0003-9945-7296) · independent researcher · cocofraise974@gmail.com
 - **Paper:** *Experts as Evidence: What Stabilising an Overloaded Mixture-of-Experts Reveals (Overdrive)*, v0, in [`paper/`](paper/) (English and French), DOI [10.5281/zenodo.24713478](https://doi.org/10.5281/zenodo.24713478)
