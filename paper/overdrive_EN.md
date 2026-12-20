@@ -1,7 +1,7 @@
 # Experts as Evidence: What Stabilising an Overloaded Mixture-of-Experts Reveals (Overdrive)
 
 **Author:** Vincent Mathieu Malet (Cocofraise) · ORCID [0009-0003-9945-7296](https://orcid.org/0009-0003-9945-7296) · Independent Researcher · cocofraise974@gmail.com
-**Status:** v0 — standalone paper. Internal results (small-n, same-lot paired panels),
+**Status:** v1 — standalone paper. Internal results (small-n, same-lot paired panels),
 framed as such. Six blocks, in three movements. The stabilisation, an empirical result: the problem and its
 mechanism (§1), the method (§2), stability and the benchmarks (§3). The thesis: the native combination
 is one of vectors that compensate one another, suboptimal when read as evidence, with its demonstration
@@ -76,6 +76,10 @@ it can answer better than native is for a benchmark the native model does not sa
 | Not yet shown | A gain in capability. On MATH-500, which the native model saturates: convergence to native, no breakage, within one or two problems. On AIME: within noise at the native count, no established difference at 16 experts. Beyond: retraining the router as an overlay, so that each piece of evidence is evaluated on its own. | §3.3, §5.1 |
 
 ---
+
+**Place in the series.** This work, the one before it and the one after it start from one observation: a frozen model contains more than its original reading draws from it. None of them changes the weights; each changes the way they are read. *Thinking in Place* (DOI [10.5281/zenodo.24507287](https://doi.org/10.5281/zenodo.24507287)) is the simplest demonstration of it: re-reading in place, with the weights unchanged. This one shows it on the experts of a mixture of experts, read as evidence rather than added up as answers. *A Statistical Model of Reality for Machine Learning: Forward World Modeling, Regression, and Prediction* gives the common method, weighing by evidence, and tests it on physical measurements before applying it to a language model.
+
+**What this paper borrows from the web, and what it is not**. The counting of votes at their due share (§4.1) is the deflation operator in its starting form, link ÷ (1 + overlaps), which is the first-order approximation of the generalised least-squares estimator (§4.2). This paper is neither an implementation of the web of the reality model, nor of its exact solution by blocks of three (k3), exact at convergence (The Deflation Operator, §11). It measures the reason itself on its data: exact inversion reaches the same precision as the canonical form but takes two to four times more noise, and has no unique solution when seventeen pieces of evidence are worth four (§4.4); shrunk towards a table of mean dependence, it becomes the best again (§4.2). Exact on a well-posed system, the solution is useful only if the dependence it is given is too: that is the role of the noise threshold in the web, and of shrinkage here.
 
 ## 1. The Problem and Its Mechanism
 
