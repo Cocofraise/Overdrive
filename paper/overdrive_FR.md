@@ -1,7 +1,7 @@
 # Les experts comme preuves : ce que révèle la stabilisation d'un Mixture-of-Experts surchargé (Overdrive)
 
 **Auteur :** Vincent Mathieu Malet (Cocofraise) · ORCID [0009-0003-9945-7296](https://orcid.org/0009-0003-9945-7296) · Chercheur indépendant · cocofraise974@gmail.com
-**Statut :** v0 — papier autonome. Résultats internes (petit-n, panels appariés même-lot),
+**Statut :** v1 — papier autonome. Résultats internes (petit-n, panels appariés même-lot),
 cadrés comme tels. Six blocs, en trois temps. La stabilisation, résultat empirique : le problème et son mécanisme (§1),
 la méthode (§2), la stabilité et les bancs (§3). La thèse : la combinaison native est celle de vecteurs
 qui se compensent, sous-optimaux lus comme des preuves, avec sa démonstration et ses mesures (§4). Les
@@ -75,6 +75,10 @@ mieux que le natif revient à un banc que le natif ne sature pas (§3.3). Sur un
 | Pas encore montré | Un gain de capacité. Sur MATH-500, que le natif sature : convergence au natif, pas de casse, à un ou deux problèmes près. Sur AIME : dans le bruit au nombre natif, aucun écart établi à 16 experts. Au-delà : réentraîner le routeur en surcouche, pour que chaque preuve soit évaluée seule. | §3.3, §5.1 |
 
 ---
+
+**Place dans la série.** Ce travail, celui qui le précède et celui qui le suit partent d'un même constat : un modèle gelé contient plus que ce que sa lecture d'origine en tire. Aucun ne modifie les poids ; chacun change la façon de les lire. *Thinking in Place* (DOI [10.5281/zenodo.24507287](https://doi.org/10.5281/zenodo.24507287)) en est la mise en évidence la plus simple : relire sur place, à poids inchangés. Celui-ci le montre sur les experts d'un mélange d'experts, lus comme des preuves plutôt qu'additionnés comme des réponses. *Un modèle statistique de la réalité pour l'apprentissage automatique : modélisation du monde en marche avant, régression et prédiction* donne la méthode commune, la pesée par la preuve, et l'éprouve sur des mesures physiques avant de la poser sur un modèle de langage.
+
+**Ce que ce papier emprunte à la toile, et ce qu'il n'en est pas**. Le comptage des votes à part due (§4.1) est l'opérateur de déflation dans sa forme de départ, lien ÷ (1 + recoupes), qui est l'approximation au premier ordre de l'estimateur des moindres carrés généralisés (§4.2). Ce papier n'est ni une implémentation de la toile du modèle de réalité, ni de sa résolution exacte par blocs de trois (k3), exacte à convergence (L'opérateur de déflation, §11). Il en mesure lui-même la raison sur ses données : l'inversion exacte y atteint la même précision que la forme canonique mais prend au bruit deux à quatre fois plus, et n'a pas de solution unique quand dix-sept preuves en valent quatre (§4.4) ; rétrécie vers une table de dépendance moyenne, elle redevient la meilleure (§4.2). Exacte sur un système bien posé, la résolution n'est utile que si la dépendance qu'on lui donne l'est aussi : c'est le rôle du seuil de bruit dans la toile, et du rétrécissement ici.
 
 ## 1. Le problème et son mécanisme
 
